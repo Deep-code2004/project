@@ -1,0 +1,10 @@
+Company,Emission_Type,Emission_Value,Year,Scope
+ABC Manufacturing Ltd,Stationary Combustion,12500,2022,Scope 1
+ABC Manufacturing Ltd,Purchased Electricity,8400,2022,Scope 2
+ABC Manufacturing Ltd,Employee Commuting,2300,2022,Scope 3
+GreenTech Solutions,Mobile Combustion,5600,2023,Scope 1
+GreenTech Solutions,Purchased Electricity,3100,2023,Scope 2
+GreenTech Solutions,Business Travel,1200,2023,Scope 3
+Urban Logistics Pvt Ltd,Mobile Combustion,15200,2021,Scope 1
+Urban Logistics Pvt Ltd,Purchased Electricity,4100,2021,Scope 2
+Urban Logistics Pvt Ltd,Third-Party Transportation,9800,2021,Scope 3

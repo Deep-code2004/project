@@ -1,0 +1,19 @@
+Company,Emission_Type,Emission_Value,Year,Scope
+TechCorp,Stationary Combustion,50000,2021,Scope 1
+TechCorp,Mobile Combustion,15000,2021,Scope 1
+TechCorp,Fugitive Emissions,5000,2021,Scope 1
+TechCorp,Purchased Electricity,30000,2021,Scope 2
+TechCorp,Business Travel,8000,2021,Scope 3
+TechCorp,Waste Disposal,3000,2021,Scope 3
+TechCorp,Stationary Combustion,48000,2022,Scope 1
+TechCorp,Mobile Combustion,14000,2022,Scope 1
+TechCorp,Fugitive Emissions,4500,2022,Scope 1
+TechCorp,Purchased Electricity,28000,2022,Scope 2
+TechCorp,Business Travel,7500,2022,Scope 3
+TechCorp,Waste Disposal,2800,2022,Scope 3
+TechCorp,Stationary Combustion,45000,2023,Scope 1
+TechCorp,Mobile Combustion,13000,2023,Scope 1
+TechCorp,Fugitive Emissions,4000,2023,Scope 1
+TechCorp,Purchased Electricity,25000,2023,Scope 2
+TechCorp,Business Travel,7000,2023,Scope 3
+TechCorp,Waste Disposal,2500,2023,Scope 3
